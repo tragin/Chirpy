@@ -1,2 +1,2 @@
 # Chirpy
-Reposity for boot.dev http server course.
+Repository for boot.dev http server course.
